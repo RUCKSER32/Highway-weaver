@@ -19,6 +19,8 @@ config/features=PackedStringArray("4.8")
 window/size/viewport_width=480
 window/size/viewport_height=820
 window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation="sensor"
 
 [rendering]
 
