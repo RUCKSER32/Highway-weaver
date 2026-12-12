@@ -1,2 +1,2 @@
 # Highway-weaver
-A vibe coded highway bike racing game
+A highway racer game made in godot engine
